@@ -2,19 +2,18 @@
 
 This repository contains data, code, and output related to the paper
 
-> Pawel, S., Bartoš, F., Siepe, B. S., Lohmann, A. (2024). Handling Missingness, Failures, and Non-Convergence in Simulation Studies: A Review of Current Practices and Recommendations. <https://doi.org/10.48550/arXiv.2409.18527>
+> Pawel, S., Bartoš, F., Siepe, B. S., Lohmann, A. (2025). Handling Missingness, Failures, and Non-Convergence in Simulation Studies: A Review of Current Practices and Recommendations. The American Statistician. <https://doi.org/10.1080/00031305.2025.2540002>
 
   
 A BibTeX entry is given by
 
 ```BibTeX
-@article{Pawel2024,
-  year = {2024},
+@article{Pawel2025,
+  year = {2025},
   author = {Samuel Pawel and Franti{\v{s}}ek Barto{\v{s}} and Bj{\"o}rn S. Siepe and Anna Lohmann},
   title = {Handling Missingness, Failures, and Non-Convergence in Simulation Studies: A Review of Current Practices and Recommendations},
-  url = {https://arxiv.org/abs/2409.18527},
-  doi = {10.48550/arXiv.2409.18527},
-  note = {arXiv preprint}
+  journal = {The American Statistician},
+  doi = {10.1080/00031305.2025.2540002}
 }
 ```
 
